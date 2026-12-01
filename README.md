@@ -1,5 +1,8 @@
 # payment-service
 
+> [!IMPORTANT]
+> **Migrated to Rust.** Since 30 November 2026 [Awesome LocalStack](https://github.com/slawekradzyminski/awesome-localstack) runs the Rust port [payment-service-rs](https://github.com/slawekradzyminski/payment-service-rs) (image `slawekradzyminski/payment-service-rs`) instead of this service. This Java repository is no longer developed; 1.4.1 is its last release.
+
 Simulated card payments for the Awesome Testing stack: a fake card provider with
 deterministic test cards, 3-D Secure, asynchronous settlement, signed result
 notifications to the backend and card refunds read from the backend's event feed.
